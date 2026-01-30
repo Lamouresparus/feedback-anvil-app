@@ -1,0 +1,15 @@
+allow_hierarchical_package_structure: true
+db_schema: {}
+dependency_code: {}
+name: Feedback App
+native_deps: []
+package_name: FeedbackApp
+runtime_options:
+  client_version: '3'
+  server_spec: {base: python310-minimal}
+  server_version: python3-full
+services:
+- source: /runtime/services/anvil/email.yml
+  client_config: {}
+  server_config: {}
+startup_form: FeedbackForm

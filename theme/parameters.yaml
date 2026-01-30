@@ -1,0 +1,20 @@
+color_scheme:
+  primary-color: '#2196F3'
+  secondary-color: '#1976D2'
+  background-color: '#FAFAFA'
+  text-color: '#333333'
+  muted-text-color: '#666666'
+  error-color: '#F44336'
+  success-color: '#4CAF50'
+
+font:
+  family: 'Roboto, Arial, sans-serif'
+  size: 14
+
+border:
+  radius: 4px
+  color: '#E0E0E0'
+
+spacing:
+  standard: 16px
+  compact: 8px

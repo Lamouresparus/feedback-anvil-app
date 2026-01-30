@@ -1,0 +1,71 @@
+components:
+- layout_properties: {full_width_row: true, grid_position: 'YVADRM,IQXOCP'}
+  name: title_label
+  properties: {align: center, bold: true, font_size: 28, role: headline, text: 'Send Us Your Feedback'}
+  type: Label
+- layout_properties: {full_width_row: true, grid_position: 'KSUDGF,WEHXFQ'}
+  name: subtitle_label
+  properties: {align: center, font_size: 14, foreground: '#666666', text: 'We value your input! Please fill out the form below.'}
+  type: Label
+- layout_properties: {grid_position: 'WQPLRH,IPKDXO'}
+  name: spacer_1
+  properties: {height: 20}
+  type: Spacer
+- layout_properties: {grid_position: 'MQHXVA,LPGJRS'}
+  name: name_label
+  properties: {bold: true, text: 'Name *'}
+  type: Label
+- layout_properties: {full_width_row: true, grid_position: 'EQRXYH,VDGKJN'}
+  name: name_textbox
+  properties: {placeholder: 'Enter your name'}
+  type: TextBox
+- layout_properties: {grid_position: 'GTNFHZ,XPBQCV'}
+  name: spacer_2
+  properties: {height: 10}
+  type: Spacer
+- layout_properties: {grid_position: 'BFNJXQ,YTDWEZ'}
+  name: email_label
+  properties: {bold: true, text: 'Email *'}
+  type: Label
+- layout_properties: {full_width_row: true, grid_position: 'KYZPWT,MDGLRQ'}
+  name: email_textbox
+  properties: {placeholder: 'Enter your email address'}
+  type: TextBox
+- layout_properties: {grid_position: 'RHJSNY,FTVXCM'}
+  name: spacer_3
+  properties: {height: 10}
+  type: Spacer
+- layout_properties: {grid_position: 'CNKYWZ,TBJPGD'}
+  name: feedback_type_label
+  properties: {bold: true, text: 'Feedback Type'}
+  type: Label
+- layout_properties: {full_width_row: true, grid_position: 'PYWKZR,NXGJTS'}
+  name: feedback_type_dropdown
+  properties: {placeholder: 'Select feedback type'}
+  type: DropDown
+- layout_properties: {grid_position: 'FQJTVY,ZMXPNA'}
+  name: spacer_4
+  properties: {height: 10}
+  type: Spacer
+- layout_properties: {grid_position: 'XNHGZK,PWJYMC'}
+  name: message_label
+  properties: {bold: true, text: 'Message *'}
+  type: Label
+- layout_properties: {full_width_row: true, grid_position: 'TKPQGY,XBNZRH'}
+  name: message_textarea
+  properties: {height: 150, placeholder: 'Tell us what you think...'}
+  type: TextArea
+- layout_properties: {grid_position: 'LWDXNB,KQFYMJ'}
+  name: spacer_5
+  properties: {height: 20}
+  type: Spacer
+- layout_properties: {full_width_row: true, grid_position: 'VJQPKX,TYZWMD'}
+  name: submit_button
+  properties: {align: center, background: '#2196F3', bold: true, font_size: 16, foreground: white, role: primary-color, text: 'Submit Feedback'}
+  type: Button
+  event_bindings: {click: submit_button_click}
+container:
+  properties: {col_widths: '{}'}
+  type: ColumnPanel
+custom_component: false
+is_package: true
